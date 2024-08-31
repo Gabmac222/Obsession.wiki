@@ -1,0 +1,15 @@
+Welcome to the Obsession wiki!
+
+![image_2024-08-31_194700411](https://github.com/user-attachments/assets/19ec5509-c3d9-4d0e-9b86-81b1820caaba)
+
+This project focuses on the development of 2.5 D Horror-Escape RPG Mobile, Desktop, and Video Game Console named “Obsession”. The project is based on Sprite Pixel games containing X lives/chances for the player to play every game. 
+
+The story behind the game is shown prior the main game. It contains a soul
+named Olivia chasing the player named Sabrina inside a mansion, and in
+order to escape from mansion, the player must collect all the six items
+required: red bag, red lipstick, red necklace, red shoes, red dress, and red
+beret. Upon the chasing part, the soul will encompass a unique trait for every item and in order for the player to surpass it, a unique mechanic which is a riddle game will arise. 
+
+Unlike traditional horror-escape RPG, players will not use any weapon except a flashlight which will make the chasing part and riddles more thrilling
+
+
