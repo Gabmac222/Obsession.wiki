@@ -1,6 +1,6 @@
 * Welcome to the Obsession wiki!
 
-[image_2024-08-31_194700411](https://github.com/user-attachments/assets/19ec5509-c3d9-4d0e-9b86-81b1820caaba)
+[[https://github.com/user-attachments/assets/19ec5509-c3d9-4d0e-9b86-81b1820caaba]]
 
 This project focuses on the development of 2.5 D Horror-Escape RPG Mobile, Desktop, and Video Game Console named “Obsession”. The project is based on Sprite Pixel games containing X lives/chances for the player to play every game. 
 
